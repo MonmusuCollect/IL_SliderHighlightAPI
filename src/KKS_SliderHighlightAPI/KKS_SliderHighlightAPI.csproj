@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net46</TargetFramework>
+    <AssemblyName>KKS_SliderHighlightAPI</AssemblyName>
+    <RootNamespace>SliderHighlightAPI</RootNamespace>
+    <Version>1.0.0</Version>
+    <DefineConstants>$(DefineConstants);KKS</DefineConstants>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\*.cs" />
+    <EmbeddedResource Include="..\Shared\bonelyfans.unity3d" LogicalName="bonelyfans.unity3d" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="BepInEx" HintPath="$(KoikatsuSunshineDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(KoikatsuSunshineDir)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(KKSManagedDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(KKSManagedDir)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(KKSManagedDir)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(KKSManagedDir)\UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="KKSAPI" HintPath="$(KKSAPIPath)" Private="false" />
+    <Reference Include="KKS_Screencap" HintPath="$(KKSScreencapPath)" Private="false" />
+  </ItemGroup>
+</Project>
